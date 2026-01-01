@@ -1,0 +1,14 @@
+/config.ini
+/*/config.ini
+*.json
+/*/*.json
+/vravenv/
+/*IaaS**
+/DUMP
+/SOURCE
+/__pycache__
+/*/__pycache__
+files.db
+/LOG
+.vscode
+/venv*

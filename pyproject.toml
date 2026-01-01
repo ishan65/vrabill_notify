@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools", "setuptools-scm", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vrabill"
+authors = [
+    { name = "Ishan Mahajan", email = "imahajan0007@gmail.com"},
+]
+description = "VRA billing in Cambridge University"
+readme = "README.md"
+requires-python = ">=3"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License"
+]
+dependencies = [
+    "requests==2.30.0",
+]
+dynamic = ["version"]
+
+[project.scripts]
+vrabill = "vrabill.__main__:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "vrabill.VERSION"}

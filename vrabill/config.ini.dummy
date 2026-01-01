@@ -1,0 +1,16 @@
+[setting]
+url = <VRA url>
+username = <VRA username>
+password = <VRA password>
+DB_create_location = <Sqlite DB will be created to track the processed file for automatic feature>
+report_vm_read_location = <location of file to pick and process eg: ./source/VM>
+report_deployment_read_location = <location of file to pick and process eg: ./source/deployment>
+report_dump_location =  <location of file to be dump eg: ./DUMP>
+LOG_DIR = <location of file where dump will be generated: eg: ./LOG>
+LOG_FILE = <Name of the LOG FILE eg: vralogs.log>
+SMTP_PORT = <portnumber eg: 587>
+SMTP_SERVER = <SMTP SEVER eg:smtp.gmail.com>
+SMTP_SENDER = <sender eg:imajan0001@gmail.com>
+SMTP_PASSWD = <password to auth SMTP server>
+DELIVER_OF_CUSTOMER_TO = <list of users to whom the cutomer report need to be delivered eg :im530@cam.ac.uk, imahajan0007@gmail.com>
+DELIVER_OF_COMPREHENSIVE_TO = <list of users to whom the comprehensive report need to be delivered eg :im530@cam.ac.uk, imahajan0007@gmail.com>
